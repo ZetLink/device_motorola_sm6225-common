@@ -416,7 +416,6 @@ vendor/lib64/liblistensoundmodel2.so
 vendor/lib64/libmulawdec.so
 
 # Media configs
-vendor/etc/seccomp_policy/mediacodec.policy
 vendor/etc/system_properties.xml
 
 # Mink-Lowi Interface daemon
