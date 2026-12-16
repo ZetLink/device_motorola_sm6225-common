@@ -1,0 +1,46 @@
+[
+  {
+    "repository": "android_hardware_motorola",
+    "target_path": "hardware/motorola"
+  },
+  {
+    "repository": "android_kernel_motorola_sm6225",
+    "target_path": "kernel/motorola/sm6225"
+  },
+  {
+    "repository": "proprietary_vendor_motorola_MotCamera-common",
+    "target_path": "vendor/motorola/MotCamera-common"
+  },
+  {
+    "repository": "proprietary_vendor_motorola_MotCameraAI-common",
+    "target_path": "vendor/motorola/MotCameraAI-common"
+  },
+  {
+    "repository": "proprietary_vendor_motorola_MotCamera2",
+    "target_path": "vendor/motorola/MotCamera2"
+  },
+  {
+    "repository": "proprietary_vendor_motorola_MotCamera2AI",
+    "target_path": "vendor/motorola/MotCamera2AI"
+  },
+  {
+    "repository": "proprietary_vendor_motorola_MotCamera3AI-bengal",
+    "target_path": "vendor/motorola/MotCamera3AI-bengal"
+  },
+  {
+    "repository": "proprietary_vendor_motorola_MotCamera4-bengal",
+    "target_path": "vendor/motorola/MotCamera4-bengal"
+  },
+  {
+    "repository": "proprietary_vendor_motorola_MotoPhotoEditor",
+    "target_path": "vendor/motorola/MotoPhotoEditor"
+  },
+  {
+    "repository": "proprietary_vendor_motorola_MotoSignatureApp",
+    "target_path": "vendor/motorola/MotoSignatureApp"
+  },
+  {
+    "repository": "proprietary_vendor_motorola_MotorolaSettingsProvider",
+    "target_path": "vendor/motorola/MotorolaSettingsProvider"
+  }
+]
